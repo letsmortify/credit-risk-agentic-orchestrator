@@ -1,0 +1,20 @@
+[
+  {
+    "company_name": "Apex Logistics Pvt Ltd",
+    "industry": "Freight & Logistics",
+    "annual_revenue": 120000000,
+    "ebitda": 22000000,
+    "total_debt": 35000000,
+    "total_equity": 20000000,
+    "annual_debt_service": 8000000
+  },
+  {
+    "company_name": "Over leveraged Realty Corp",
+    "industry": "Speculative Real Estate",
+    "annual_revenue": 80000000,
+    "ebitda": 10000000,
+    "total_debt": 90000000,
+    "total_equity": 15000000,
+    "annual_debt_service": 12000000
+  }
+]

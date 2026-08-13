@@ -1,0 +1,9 @@
+BANK COMMERCIAL CREDIT POLICY (MOCK ENTERPRISE STANDARD)
+
+Maximum Allowable Leverage: The Debt-to-Equity (D/E) ratio for any commercial borrower must not exceed 2.5x.
+
+Minimum Debt Service Coverage: The Debt Service Coverage Ratio (DSCR) must be a minimum of 1.25x.
+
+Prohibited Industries: No credit facilities shall be extended to entities operating in speculative real estate, cryptocurrency infrastructure, or firearms manufacturing.
+
+Escalation Protocol: Any variance or breach of the above metrics requires a formal "Policy Deviation Flag" and must pause for manual Senior Credit Officer sign-off.
